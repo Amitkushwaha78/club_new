@@ -1,55 +1,73 @@
-Club Community Portal 🚀
+# 🚀 Club Community Portal
 
-A modern college club management platform built with Node.js, Express, Socket.IO, and AI Chatbot integration.
-This project helps students interact with different clubs, receive notices, chat in real-time, and get AI-powered assistance.
+A modern college club management platform built using **Node.js, Express.js, Socket.IO, and AI Chatbot integration**.
 
-✨ Features
-🏠 Homepage
-Beautiful modern UI
-Club showcase
-Smooth navigation between pages
-💬 Real-Time Chatroom
-Live group chat using Socket.IO
-Online users tracking
-Real-time messaging
-Notice broadcasting inside chatroom
-📢 Notice Board
-Dynamic notice posting
-Club-wise filtering
-Real-time notice updates
-Admin notice management
-🤖 AI Chatbot
-Floating chatbot widget (WhatsApp/Meta AI style)
-AI-powered student assistant
-Answers questions related to:
-Clubs
-Events
-Registrations
-Notices
-Chatroom
-Integrated using Gemini / Groq API
-👨‍💻 Admin Panel
-Create notices
-Broadcast notices
-Manage updates
-🌙 Modern UI
-Dark / Light mode
-Responsive design
-Discord + WhatsApp inspired interface
-🛠️ Tech Stack
-Frontend
-HTML
-CSS
-JavaScript
-Backend
-Node.js
-Express.js
-Socket.IO
-APIs
-Gemini API / Groq API
-REST APIs
+This project helps students:
+- Join club communities
+- Chat in real-time
+- Receive notices instantly
+- Interact with an AI assistant
+- Stay updated about events and registrations
 
+---
 
+# ✨ Features
+
+## 🏠 Homepage
+- Modern responsive UI
+- Smooth navigation
+- Dark/Light mode support
+
+## 💬 Real-Time Chatroom
+- Live messaging with Socket.IO
+- Online users tracking
+- Group chat support
+- Real-time updates
+
+## 📢 Notice Board
+- Club-wise notice filtering
+- Dynamic notices
+- Live notice updates
+- Admin broadcasting system
+
+## 🤖 AI Chatbot
+- Floating Meta AI style chatbot
+- Answers student queries
+- Helps regarding:
+  - Events
+  - Clubs
+  - Notices
+  - Registrations
+  - Chatroom
+
+## 👨‍💻 Admin Panel
+- Add notices
+- Manage announcements
+- Broadcast notices to chatroom
+
+---
+
+# 🛠️ Tech Stack
+
+## Frontend
+- HTML
+- CSS
+- JavaScript
+
+## Backend
+- Node.js
+- Express.js
+- Socket.IO
+
+## AI Integration
+- Gemini API
+- Groq API
+
+---
+
+# 📂 Folder Structure
+
+```bash
 club/
 │
 ├── backend/
