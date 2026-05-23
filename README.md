@@ -1,22 +1,66 @@
-# Club App (Demo)
+Club Community Portal 🚀
 
-This is a small demo showing user registration with OTP mobile verification, login with JWT, and a static frontend.
+A modern college club management platform built with Node.js, Express, Socket.IO, and AI Chatbot integration.
+This project helps students interact with different clubs, receive notices, chat in real-time, and get AI-powered assistance.
 
-Quick start
+✨ Features
+🏠 Homepage
+Beautiful modern UI
+Club showcase
+Smooth navigation between pages
+💬 Real-Time Chatroom
+Live group chat using Socket.IO
+Online users tracking
+Real-time messaging
+Notice broadcasting inside chatroom
+📢 Notice Board
+Dynamic notice posting
+Club-wise filtering
+Real-time notice updates
+Admin notice management
+🤖 AI Chatbot
+Floating chatbot widget (WhatsApp/Meta AI style)
+AI-powered student assistant
+Answers questions related to:
+Clubs
+Events
+Registrations
+Notices
+Chatroom
+Integrated using Gemini / Groq API
+👨‍💻 Admin Panel
+Create notices
+Broadcast notices
+Manage updates
+🌙 Modern UI
+Dark / Light mode
+Responsive design
+Discord + WhatsApp inspired interface
+🛠️ Tech Stack
+Frontend
+HTML
+CSS
+JavaScript
+Backend
+Node.js
+Express.js
+Socket.IO
+APIs
+Gemini API / Groq API
+REST APIs
 
-1. Copy `.env.example` to `.env` and adjust `MONGO_URI` and `JWT_SECRET`.
-2. Install dependencies:
 
-   npm install
-
-3. Start the server:
-
-   npm run start
-
-The server serves the static files in the project root. Open `http://localhost:4000/testing.html` to use the demo UI.
-
-Notes
-
-- OTPs are printed to the server console in this demo. To send real SMS, integrate an SMS provider (Twilio, etc.) where the server logs the OTP.
-- Passwords are stored hashed using bcrypt.
-- This is a demo and should not be used in production without further hardening (rate limiting, secure cookie handling, TLS, input validation, etc.).
+club/
+│
+├── backend/
+│   └── server.js
+│
+├── frontend/
+│   ├── css/
+│   ├── js/
+│   ├── components/
+│   └── pages/
+│
+├── .env
+├── package.json
+└── README.md
